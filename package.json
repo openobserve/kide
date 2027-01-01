@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@kubernetes/client-node": "^2.0.3",
-    "@tanstack/vue-table": "^9.3.5",
+    "@tanstack/vue-table": "^9.3.8",
     "@tauri-apps/api": "^2.13.0",
     "@types/js-yaml": "^4.0.9",
     "@xterm/addon-fit": "^0.11.0",
